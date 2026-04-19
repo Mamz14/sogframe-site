@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SOGZ — Cinematic Visual Storyteller</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@200;300;400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============ PRELOADER ============ -->
+  <div id="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-counter" id="preloaderCounter">0</div>
+      <div class="preloader-bar"><div class="preloader-bar-fill" id="preloaderBar"></div></div>
+      <div class="preloader-brand">
+        <span>S</span><span>O</span><span>G</span><span>Z</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ CURSOR ============ -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+  <div class="cursor-text" id="cursorText">View</div>
+
+  <!-- ============ NAVBAR ============ -->
+  <nav id="navbar">
+    <a href="#hero" class="nav-logo">
+      <span class="logo-text">SOGZ</span>
+      <span class="logo-line"></span>
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="#portfolio"><span data-text="Work">Work</span></a>
+      <a href="#categories"><span data-text="Services">Services</span></a>
+      <a href="#equipment"><span data-text="Gear">Gear</span></a>
+      <a href="#about"><span data-text="Story">Story</span></a>
+      <a href="#contact"><span data-text="Contact">Contact</span></a>
+    </div>
+    <div class="nav-right">
+      <a href="#contact" class="nav-cta">Let's Talk</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============ MOBILE MENU ============ -->
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-menu-bg"></div>
+    <div class="mobile-menu-inner">
+      <a href="#hero" class="mobile-link"><span class="mobile-link-num">01</span><span class="mobile-link-text">Home</span></a>
+      <a href="#portfolio" class="mobile-link"><span class="mobile-link-num">02</span><span class="mobile-link-text">Portfolio</span></a>
+      <a href="#categories" class="mobile-link"><span class="mobile-link-num">03</span><span class="mobile-link-text">Services</span></a>
+      <a href="#equipment" class="mobile-link"><span class="mobile-link-num">04</span><span class="mobile-link-text">Gear</span></a>
+      <a href="#about" class="mobile-link"><span class="mobile-link-num">05</span><span class="mobile-link-text">Story</span></a>
+      <a href="#contact" class="mobile-link"><span class="mobile-link-num">06</span><span class="mobile-link-text">Contact</span></a>
+    </div>
+    <div class="mobile-menu-footer">
+      <a href="https://instagram.com/sogz" target="_blank">Instagram</a>
+      <a href="https://vimeo.com/sogz" target="_blank">Vimeo</a>
+      <a href="mailto:hello@sogz.com">Email</a>
+    </div>
+  </div>
+
+  <!-- ============ HERO ============ -->
+  <section id="hero">
+    <div class="hero-video-wrap">
+      <video autoplay muted loop playsinline id="heroVideo" poster="https://images.unsplash.com/photo-1536240478700-b869070f9279?w=1920&q=80">
+        <source src="https://cdn.coverr.co/videos/coverr-aerial-view-of-city-at-night-3013/1080p.mp4" type="video/mp4" />
+      </video>
+      <div class="hero-overlay"></div>
+      <div class="hero-grain"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-left">
+        <div class="hero-label">
+          <span class="hero-label-line"></span>
+          <span class="hero-label-text reveal-hero">Visual Storyteller</span>
+        </div>
+      </div>
+      <div class="hero-center">
+        <h1 class="hero-title">
+          <span class="title-line">
+            <span class="title-word reveal-hero" style="--delay:.2s">Crafting</span>
+          </span>
+          <span class="title-line">
+            <span class="title-word reveal-hero" style="--delay:.35s">Visual</span>
+            <span class="title-word title-italic reveal-hero" style="--delay:.5s">Stories</span>
+          </span>
+        </h1>
+        <div class="hero-bottom-row">
+          <p class="hero-sub reveal-hero" style="--delay:.65s">Premium cinematic content for brands<br/>that demand excellence</p>
+          <a href="#portfolio" class="hero-cta reveal-hero" style="--delay:.8s">
+            <span class="cta-text">Explore Work</span>
+            <span class="cta-icon"><i class="fa-solid fa-arrow-down-long"></i></span>
+          </a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="hero-reel-tag reveal-hero" style="--delay:.9s">
+          <span>Showreel</span>
+          <span>2026</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <span class="hero-scroll-text">Scroll</span>
+      <div class="hero-scroll-line"></div>
+    </div>
+
+    <div class="hero-frame">
+      <span class="frame-corner frame-tl"></span>
+      <span class="frame-corner frame-tr"></span>
+      <span class="frame-corner frame-bl"></span>
+      <span class="frame-corner frame-br"></span>
+    </div>
+  </section>
+
+  <!-- ============ PORTFOLIO ============ -->
+  <section id="portfolio" class="section">
+    <div class="portfolio-header">
+      <div class="portfolio-header-left reveal-on-scroll">
+        <span class="section-num">01</span>
+        <span class="section-label">Selected Work</span>
+      </div>
+      <h2 class="portfolio-title reveal-on-scroll">
+        <span>Featured</span>
+        <em>Projects</em>
+      </h2>
+      <p class="portfolio-desc reveal-on-scroll">A curated collection of cinematic productions<br/>crafted for the world's most discerning brands.</p>
+    </div>
+
+    <!-- Bento Masonry Grid -->
+    <div class="portfolio-bento">
+      <!-- Row 1: hero large + small stack -->
+      <article class="bento-item bento-hero reveal-on-scroll" data-category="hotels" data-index="0">
+        <div class="bento-img">
+          <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=900&q=80" alt="Luxury Resort" loading="lazy" />
+        </div>
+        <div class="bento-overlay">
+          <span class="bento-num">01</span>
+          <span class="bento-cat">Hotels &amp; Resorts</span>
+          <h3 class="bento-title">Azure Coastal Resort</h3>
+          <p class="bento-type">Cinematic Brand Film</p>
+        </div>
+      </article>
+
+      <article class="bento-item bento-tall reveal-on-scroll" data-category="restaurants" data-index="1">
+        <div class="bento-img">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&q=80" alt="Fine Dining" loading="lazy" />
+        </div>
+        <div class="bento-overlay">
+          <span class="bento-num">02</span>
+          <span class="bento-cat">Restaurants &amp; Cafes</span>
+          <h3 class="bento-title">Maison Lumière</h3>
+          <p class="bento-type">Culinary Story</p>
+        </div>
+      </article>
+
+      <article class="bento-item bento-std reveal-on-scroll" data-category="events" data-index="2">
+        <div class="bento-img">
+          <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=800&q=80" alt="Wedding" loading="lazy" />
+        </div>
+        <div class="bento-overlay">
+          <span class="bento-num">03</span>
+          <span class="bento-cat">Events</span>
+          <h3 class="bento-title">Eternal Vows</h3>
+          <p class="bento-type">Wedding Film</p>
+        </div>
+      </article>
+
+      <!-- Row 2: wide panoramic + square -->
+      <article class="bento-item bento-wide reveal-on-scroll" data-category="boats" data-index="3">
+        <div class="bento-img">
+          <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=1000&q=80" alt="Yacht" loading="lazy" />
+        </div>
+        <div class="bento-overlay">
+          <span class="bento-num">04</span>
+          <span class="bento-cat">Boats &amp; Clubs</span>
+          <h3 class="bento-title">Sapphire Yacht Club</h3>
+          <p class="bento-type">Lifestyle Reel</p>
+        </div>
+      </article>
+
+      <article class="bento-item bento-square reveal-on-scroll" data-category="brands" data-index="4">
+        <div class="bento-img">
+          <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=800&q=80" alt="Personal Brand" loading="lazy" />
+        </div>
+        <div class="bento-overlay">
+          <span class="bento-num">05</span>
+          <span class="bento-cat">Personal Brands</span>
+          <h3 class="bento-title">Sofia Valenté</h3>
+          <p class="bento-type">Brand Identity Film</p>
+        </div>
+      </article>
+
+      <!-- Row 3: medium + large feature -->
+      <article class="bento-item bento-std reveal-on-scroll" data-category="hotels" data-index="5">
+        <div class="bento-img">
+          <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&q=80" alt="Hotel Suite" loading="lazy" />
+        </div>
+        <div class="bento-overlay">
+          <span class="bento-num">06</span>
+          <span class="bento-cat">Hotels &amp; Resorts</span>
+          <h3 class="bento-title">The Grand Palazzo</h3>
+          <p class="bento-type">Luxury Suite Showcase</p>
+        </div>
+      </article>
+
+      <article class="bento-item bento-tall reveal-on-scroll" data-category="restaurants" data-index="6">
+        <div class="bento-img">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80" alt="Culinary" loading="lazy" />
+        </div>
+        <div class="bento-overlay">
+          <span class="bento-num">07</span>
+          <span class="bento-cat">Restaurants &amp; Cafes</span>
+          <h3 class="bento-title">Noir Kitchen</h3>
+          <p class="bento-type">Chef's Table Film</p>
+        </div>
+      </article>
+
+      <article class="bento-item bento-hero reveal-on-scroll" data-category="events" data-index="7">
+        <div class="bento-img">
+          <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=900&q=80" alt="Party" loading="lazy" />
+        </div>
+        <div class="bento-overlay">
+          <span class="bento-num">08</span>
+          <span class="bento-cat">Events</span>
+          <h3 class="bento-title">Midnight Gala</h3>
+          <p class="bento-type">Event Highlight Reel</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ LIGHTBOX ============ -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose"><i class="fa-solid fa-xmark"></i></button>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev"><i class="fa-solid fa-arrow-left-long"></i></button>
+    <button class="lightbox-nav lightbox-next" id="lightboxNext"><i class="fa-solid fa-arrow-right-long"></i></button>
+    <div class="lightbox-content">
+      <img id="lightboxImg" src="" alt="" />
+    </div>
+    <div class="lightbox-info">
+      <span class="lightbox-cat" id="lightboxCat"></span>
+      <h3 id="lightboxTitle"></h3>
+      <p id="lightboxDesc"></p>
+    </div>
+    <div class="lightbox-counter">
+      <span id="lightboxCurrent">01</span>
+      <span class="lightbox-sep">/</span>
+      <span id="lightboxTotal">08</span>
+    </div>
+  </div>
+
+  <!-- ============ CATEGORIES ============ -->
+  <section id="categories" class="section">
+    <div class="categories-header">
+      <div class="categories-header-top reveal-on-scroll">
+        <span class="section-num">02</span>
+        <span class="section-label">What I Do</span>
+      </div>
+      <h2 class="categories-title reveal-on-scroll">
+        <span>Areas of</span>
+        <em>Expertise</em>
+      </h2>
+    </div>
+
+    <div class="category-list" id="categoryShowcase">
+      <a href="#" class="cat-row" data-cat="hotels">
+        <div class="cat-row-inner">
+          <span class="cat-row-num">01</span>
+          <h3 class="cat-row-title">Luxury Hotels &amp; Resorts</h3>
+          <p class="cat-row-desc">Cinematic tours &amp; brand films</p>
+          <span class="cat-row-count">12 Projects</span>
+        </div>
+        <div class="cat-row-img">
+          <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=600&q=80" alt="Hotels" loading="lazy" />
+        </div>
+      </a>
+
+      <a href="#" class="cat-row" data-cat="restaurants">
+        <div class="cat-row-inner">
+          <span class="cat-row-num">02</span>
+          <h3 class="cat-row-title">Restaurants &amp; Cafes</h3>
+          <p class="cat-row-desc">Culinary storytelling</p>
+          <span class="cat-row-count">9 Projects</span>
+        </div>
+        <div class="cat-row-img">
+          <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=600&q=80" alt="Restaurants" loading="lazy" />
+        </div>
+      </a>
+
+      <a href="#" class="cat-row" data-cat="events">
+        <div class="cat-row-inner">
+          <span class="cat-row-num">03</span>
+          <h3 class="cat-row-title">Ceremonies &amp; Events</h3>
+          <p class="cat-row-desc">Weddings, galas &amp; celebrations</p>
+          <span class="cat-row-count">18 Projects</span>
+        </div>
+        <div class="cat-row-img">
+          <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=600&q=80" alt="Events" loading="lazy" />
+        </div>
+      </a>
+
+      <a href="#" class="cat-row" data-cat="boats">
+        <div class="cat-row-inner">
+          <span class="cat-row-num">04</span>
+          <h3 class="cat-row-title">Boats &amp; Beach Clubs</h3>
+          <p class="cat-row-desc">Luxury waterfront experiences</p>
+          <span class="cat-row-count">7 Projects</span>
+        </div>
+        <div class="cat-row-img">
+          <img src="https://images.unsplash.com/photo-1567899378494-47b22a2ae96a?w=600&q=80" alt="Boats" loading="lazy" />
+        </div>
+      </a>
+
+      <a href="#" class="cat-row" data-cat="brands">
+        <div class="cat-row-inner">
+          <span class="cat-row-num">05</span>
+          <h3 class="cat-row-title">Personal Brands</h3>
+          <p class="cat-row-desc">Visual identity for influencers</p>
+          <span class="cat-row-count">15 Projects</span>
+        </div>
+        <div class="cat-row-img">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=600&q=80" alt="Personal Brands" loading="lazy" />
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ============ MARQUEE ============ -->
+  <div class="marquee-section">
+    <div class="marquee-track">
+      <div class="marquee-content">
+        <span>Cinematic</span><span class="marquee-dot">✦</span>
+        <span>Storytelling</span><span class="marquee-dot">✦</span>
+        <span>Luxury</span><span class="marquee-dot">✦</span>
+        <span>Visuals</span><span class="marquee-dot">✦</span>
+        <span>Production</span><span class="marquee-dot">✦</span>
+        <span>Cinematic</span><span class="marquee-dot">✦</span>
+        <span>Storytelling</span><span class="marquee-dot">✦</span>
+        <span>Luxury</span><span class="marquee-dot">✦</span>
+        <span>Visuals</span><span class="marquee-dot">✦</span>
+        <span>Production</span><span class="marquee-dot">✦</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ EQUIPMENT ============ -->
+  <section id="equipment" class="section">
+    <div class="equipment-layout">
+      <div class="equipment-left reveal-on-scroll">
+        <span class="section-num">03</span>
+        <span class="section-label">Tools of the Craft</span>
+        <h2 class="equipment-title">
+          <span>Equipment</span>
+          <span>&amp; <em>Expertise</em></span>
+        </h2>
+        <p class="equipment-desc">Professional-grade cinema tools paired with years of creative expertise to deliver exceptional results.</p>
+      </div>
+      <div class="equipment-right">
+        <div class="equip-group reveal-on-scroll">
+          <div class="equip-header">
+            <div class="equip-icon"><i class="fa-solid fa-video"></i></div>
+            <h3>Cinema Cameras</h3>
+          </div>
+          <div class="equip-tags">
+            <span class="equip-badge">Sony FX6</span>
+            <span class="equip-badge">Canon C70</span>
+            <span class="equip-badge">RED Komodo</span>
+            <span class="equip-badge">Sony A7S III</span>
+          </div>
+        </div>
+
+        <div class="equip-group reveal-on-scroll">
+          <div class="equip-header">
+            <div class="equip-icon"><i class="fa-solid fa-helicopter"></i></div>
+            <h3>Aerial Systems</h3>
+          </div>
+          <div class="equip-tags">
+            <span class="equip-badge">DJI Inspire 3</span>
+            <span class="equip-badge">DJI Mavic 3 Pro</span>
+            <span class="equip-badge">DJI Mini 4 Pro</span>
+          </div>
+        </div>
+
+        <div class="equip-group reveal-on-scroll">
+          <div class="equip-header">
+            <div class="equip-icon"><i class="fa-solid fa-lightbulb"></i></div>
+            <h3>Lighting</h3>
+          </div>
+          <div class="equip-tags">
+            <span class="equip-badge">Aputure 600d Pro</span>
+            <span class="equip-badge">Nanlite Forza</span>
+            <span class="equip-badge">Godox VL300 II</span>
+            <span class="equip-badge">RGB Panels</span>
+          </div>
+        </div>
+
+        <div class="equip-group reveal-on-scroll">
+          <div class="equip-header">
+            <div class="equip-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+            <h3>Post-Production</h3>
+          </div>
+          <div class="equip-tags">
+            <span class="equip-badge">Premiere Pro</span>
+            <span class="equip-badge">After Effects</span>
+            <span class="equip-badge">DaVinci Resolve</span>
+            <span class="equip-badge">Cinema 4D</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about" class="section">
+    <div class="about-layout">
+      <div class="about-col-left">
+        <div class="about-header reveal-on-scroll">
+          <span class="section-num">04</span>
+          <span class="section-label">The Story</span>
+        </div>
+        <h2 class="about-title reveal-on-scroll">
+          <span>Behind</span>
+          <span>the <em>Lens</em></span>
+        </h2>
+        <div class="about-image reveal-on-scroll">
+          <div class="about-img-wrap">
+            <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=700&q=80" alt="Filmmaker at work" loading="lazy" />
+          </div>
+          <div class="about-img-tag">
+            <span>Est. 2018</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-col-right">
+        <div class="about-quote reveal-on-scroll">
+          <blockquote>Every frame is a chance to tell a story that moves people.</blockquote>
+        </div>
+        <div class="about-text reveal-on-scroll">
+          <p>With over eight years behind the lens, I've dedicated my craft to transforming ordinary moments into extraordinary cinematic experiences. My work lives at the intersection of art and commerce — creating visual narratives that don't just showcase brands, but make audiences <em>feel</em> something.</p>
+          <p>From the sun-drenched terraces of Mediterranean resorts to the intimate candlelight of a private ceremony, I approach every project with the same philosophy: light, motion, and emotion are the universal language of storytelling.</p>
+        </div>
+        <div class="about-stats reveal-on-scroll">
+          <div class="stat">
+            <span class="stat-number" data-target="150">0</span><span class="stat-suffix">+</span>
+            <span class="stat-label">Projects<br/>Delivered</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-target="50">0</span><span class="stat-suffix">+</span>
+            <span class="stat-label">Brands<br/>Trusted</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-target="8">0</span><span class="stat-suffix">yr</span>
+            <span class="stat-label">Years of<br/>Experience</span>
+          </div>
+        </div>
+        <div class="about-signature reveal-on-scroll">
+          <div class="sig-line"></div>
+          <div class="sig-info">
+            <span class="sig-name">SOGZ</span>
+            <span class="sig-title">Director &amp; Cinematographer</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="section">
+    <div class="contact-layout">
+      <div class="contact-left reveal-on-scroll">
+        <div class="contact-header">
+          <span class="section-num">05</span>
+          <span class="section-label">Get in Touch</span>
+        </div>
+        <h2 class="contact-title">
+          <span>Let's Create</span>
+          <span>Something</span>
+          <em>Beautiful</em>
+        </h2>
+        <p class="contact-desc">Have a project in mind? I'd love to hear about it.<br/>Let's discuss how we can bring your vision to life.</p>
+        <div class="contact-links">
+          <a href="mailto:hello@sogz.com" class="contact-link">
+            <span class="contact-link-icon"><i class="fa-solid fa-envelope"></i></span>
+            <span class="contact-link-label">Email</span>
+            <span class="contact-link-value">hello@sogz.com</span>
+          </a>
+          <a href="https://wa.me/1234567890" target="_blank" class="contact-link">
+            <span class="contact-link-icon"><i class="fa-brands fa-whatsapp"></i></span>
+            <span class="contact-link-label">WhatsApp</span>
+            <span class="contact-link-value">+1 234 567 890</span>
+          </a>
+          <a href="https://instagram.com/sogz" target="_blank" class="contact-link">
+            <span class="contact-link-icon"><i class="fa-brands fa-instagram"></i></span>
+            <span class="contact-link-label">Instagram</span>
+            <span class="contact-link-value">@sogz</span>
+          </a>
+        </div>
+      </div>
+      <div class="contact-right reveal-on-scroll">
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <input type="text" id="formName" required placeholder=" " />
+              <label for="formName">Your Name</label>
+              <div class="form-line"></div>
+            </div>
+            <div class="form-group">
+              <input type="email" id="formEmail" required placeholder=" " />
+              <label for="formEmail">Email</label>
+              <div class="form-line"></div>
+            </div>
+          </div>
+          <div class="form-group">
+            <select id="formService" required>
+              <option value="" disabled selected></option>
+              <option>Hotel / Resort Film</option>
+              <option>Restaurant / Cafe Content</option>
+              <option>Event / Wedding Coverage</option>
+              <option>Boat / Beach Club Content</option>
+              <option>Personal Brand Film</option>
+              <option>Other</option>
+            </select>
+            <label for="formService">Project Type</label>
+            <div class="form-line"></div>
+          </div>
+          <div class="form-group">
+            <textarea id="formMsg" rows="4" required placeholder=" "></textarea>
+            <label for="formMsg">Tell me about your project</label>
+            <div class="form-line"></div>
+          </div>
+          <button type="submit" class="form-submit">
+            <span class="submit-text">Send Message</span>
+            <span class="submit-icon"><i class="fa-solid fa-arrow-right-long"></i></span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer id="footer">
+    <div class="footer-top">
+      <div class="footer-logo-big">SOGZ</div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-col">
+        <span class="footer-heading">Connect</span>
+        <div class="footer-social">
+          <a href="https://instagram.com/sogz" target="_blank">Instagram</a>
+          <a href="https://vimeo.com/sogz" target="_blank">Vimeo</a>
+          <a href="https://youtube.com/@sogz" target="_blank">YouTube</a>
+          <a href="https://behance.net/sogz" target="_blank">Behance</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <span class="footer-heading">Location</span>
+        <p>Available Worldwide</p>
+      </div>
+      <div class="footer-col">
+        <span class="footer-heading">Inquiries</span>
+        <a href="mailto:hello@sogz.com">hello@sogz.com</a>
+      </div>
+    </div>
+    <div class="footer-line"></div>
+    <div class="footer-copy">
+      <span>&copy; 2026 SOGZ</span>
+      <span>All rights reserved</span>
+    </div>
+  </footer>
+
+  <!-- ============ FLOATING CONTACT ============ -->
+  <a href="#contact" class="floating-contact" id="floatingContact" aria-label="Contact">
+    <span class="floating-pulse"></span>
+    <i class="fa-solid fa-paper-plane"></i>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
